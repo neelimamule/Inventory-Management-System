@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventory Dashboard</title>
+  <link rel="stylesheet" href="IMS.css" />
+</head>
+<body> 
+  <div class="app">
+    <header>
+      <h1>🧮 Inventory Dashboard</h1>
+      <p>Track your products with ease</p>
+    </header>
+
+    <section class="form-section">
+      <form id="inventoryForm">
+        <input type="text" id="productName" placeholder="Product Name" required />
+        <input type="number" id="productQty" placeholder="Quantity" required />
+        <input type="number" id="productPrice" placeholder="Price ₹" required />
+        <button type="submit">Add Product</button>
+      </form>
+    </section>
+
+    <section class="table-section">
+      <h2>📋 Inventory List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="inventoryTable"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="IMS.js"></script>
+</body>
+</html>
+
